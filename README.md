@@ -1,4 +1,16 @@
-# Telegram channel shop
+<div align="center">
+
+# Channel Shop
+
+**Магазин в одном посте канала: каталог, остатки и кнопки «Купить»**
+
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 The bot keeps one catalog post in a Telegram channel. It lists products, prices, links/descriptions, and remaining stock. Each in-stock product gets a **Buy** button that opens the bot and asks the customer to confirm.
 
