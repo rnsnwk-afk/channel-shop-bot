@@ -49,7 +49,7 @@ The first `/setchannel` publishes and pins the catalog post. Later product and s
 
 If you used the earlier bot version, existing products start with stock `0`; set their quantities with `/setstock ID Количество` before publishing.
 
-## Admin commands
+## <a><img src="docs/readme/chat.svg" width="35" alt="" align="absmiddle"></a>Admin commands
 
 - `/help` — show command list
 - `/setchannel @channelname` — connect the sales channel
