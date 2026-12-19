@@ -1,16 +1,20 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Channel Shop — Магазин в одном посте">
+  </picture>
+</p>
 
-# Channel Shop
+<p align="center">
+  <a href="#start"><img src="docs/readme/start-mint.svg" alt="Запуск" width="112"></a> &nbsp;
+  <a href="https://github.com/rnsnwk-afk/channel-shop-bot/archive/refs/heads/main.zip"><img src="docs/readme/zip.svg" alt="Скачать ZIP" width="147"></a>
+</p>
 
-**Магазин в одном посте канала: каталог, остатки и кнопки «Купить»**
+<p align="center"><strong>Магазин в одном посте канала: каталог, остатки и кнопки «Купить»</strong></p>
 
-![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+<p align="center"><sub>Python · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
-</div>
-
-## О проекте
+## <a><img src="docs/readme/shop.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
 The bot keeps one catalog post in a Telegram channel. It lists products, prices, links/descriptions, and remaining stock. Each in-stock product gets a **Buy** button that opens the bot and asks the customer to confirm.
 
@@ -18,7 +22,9 @@ After confirmation, the bot reserves one unit, updates the channel post, and sen
 
 The bot uses Python 3.10+, the standard library, and SQLite.
 
-## Run
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Run
 
 1. Create a bot with [@BotFather](https://t.me/BotFather) and copy its token.
 2. Set the token and start the bot:
@@ -59,4 +65,8 @@ Use `0` as the price for “price on request.” A purchase reserves one unit; t
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-mint.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
